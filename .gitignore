@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+살림고_백업_*.json
+살림고_재고_*.csv
+살림고_이력_*.csv
+.env
