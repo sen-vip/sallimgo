@@ -1,7 +1,7 @@
 // Reconstructed deployment support, 2026-12-12. Bump revision for every release.
 const PREFIX = 'sallimgo:' + self.registration.scope + ':';
-const CACHE = PREFIX + 'v0.4.0-recovery.1';
-const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
+const CACHE = PREFIX + 'v0.5.0-family-preview.1';
+const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './family-config.js', './family-sync.js'];
 const URLS = new Set(FILES.map(p => new URL(p, self.registration.scope).href));
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES.map(p => new Request(new URL(p,self.registration.scope),{cache:'reload'})))));
